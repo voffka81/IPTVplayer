@@ -4,11 +4,17 @@ IPTV player with a shared .NET core and separate user interfaces.
 
 ## Screenshots
 
-| Channel browser | Player |
-| --- | --- |
-| ![IPTVplayer channel picker](docs/release-assets/2.0.0/channel-picker.png) | ![IPTVplayer playback](docs/release-assets/2.0.0/player.png) |
+### Channel browser
 
-*Screenshots from version 2.0.0.*
+![Channel browser](docs/Screenshots/channel-browser.webp)
+
+| Live TV & playback | Quick channel switching |
+| --- | --- |
+| ![Playback](docs/Screenshots/playback.webp) | ![Channel switching](docs/Screenshots/channel-switching.webp) |
+
+| Electronic program guide | Playlist & provider settings |
+| --- | --- |
+| ![Program guide](docs/Screenshots/program-guide.webp) | ![Settings](docs/Screenshots/settings.webp) |
 
 ## Projects
 
