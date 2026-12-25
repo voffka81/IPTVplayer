@@ -2,6 +2,14 @@
 
 IPTV player with a shared .NET core and separate user interfaces.
 
+## Screenshots
+
+| Channel browser | Player |
+| --- | --- |
+| ![IPTVplayer channel picker](docs/release-assets/2.0.0/channel-picker.png) | ![IPTVplayer playback](docs/release-assets/2.0.0/player.png) |
+
+*Screenshots from version 2.0.0.*
+
 ## Projects
 
 - **TV Player Avalonia** — desktop application for Windows, macOS, and Linux.
